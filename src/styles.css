@@ -1,0 +1,45 @@
+:root {
+    --radius: 16px;
+    --midnight-blue-50: #F5F6FD;
+    --midnight-blue-100: #E3E9FF;
+    --midnight-blue-200: #CDD8FE;
+    --midnight-blue-300: #ADBEFE;
+    --midnight-blue-400: #849AFF;
+    --midnight-blue-500: #6479FE;
+    --midnight-blue-600: #4C55FF;
+    --midnight-blue-700: #3F2CFE;
+    --midnight-blue-800: #3404E2;
+    --midnight-blue-900: #2A1FB6;
+    --midnight-blue-950: #191970;
+}
+
+body {
+    box-sizing: border-box;
+    font-size: 1.15rem;
+}
+
+html,
+body,
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    all: unset;
+    cursor: pointer;
+}
+
+/* Layout Styles */
+
+#page-content {
+    display: flex;
+}
+
+.form {
+    flex-grow: 3;
+}
+
+.table {
+    flex-grow: 6;
+}
